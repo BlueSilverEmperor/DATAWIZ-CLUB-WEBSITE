@@ -20,16 +20,9 @@ export const socialHandles = [
   {
     id: "linkedin",
     label: "LinkedIn",
-    handle: "DATAWIZ NMIT",
-    url: "https://www.linkedin.com/",
+    handle: "DataWiz NMIT",
+    url: "https://www.linkedin.com/company/datawiznmit/posts/",
     description: "Industry talks, alumni network & career updates",
-  },
-  {
-    id: "github",
-    label: "GitHub",
-    handle: "datawiz-nmit",
-    url: "https://github.com/",
-    description: "Open-source club projects, datasets & notebooks",
   },
   {
     id: "email",
@@ -156,6 +149,32 @@ export const aboutContent = {
     "Our club aims to create an environment where students can explore new technologies, exchange ideas, gain practical experience, and develop solutions to real-world challenges.",
     "Through technical events, workshops, competitions, and collaborative initiatives, DataWiz empowers students to become confident learners, creative thinkers, and future-ready innovators.",
   ],
+  story: {
+    title: "The Story of DataWiz – From One Dream to a Legacy",
+    paragraphs: [
+      "Every great journey begins with a dream, and DataWiz was no different.",
+      "What started as just one person's dream of building something of their own slowly turned into something much bigger. With only a handful of supporters, limited resources, and a vision that many couldn't understand, the journey wasn't easy. There were people who doubted us, and very few who believed it would become what it is today.",
+      "But we chose not to answer with words. We chose to answer through our work.",
+      "Step by step, event by event, and challenge by challenge, we built something we could proudly call our own. What once began as a small group of passionate individuals gradually grew into a vibrant community of learners, leaders, innovators, and achievers.",
+      "Today, DataWiz is more than just a departmental club. It is a family, a platform for opportunities, a space for creativity, and a place where ideas turn into action. From conducting events and workshops to organizing large-scale initiatives, we have continuously pushed ourselves to dream bigger and achieve more.",
+      "The journey from being a few people with one shared dream to becoming a huge family is what makes DataWiz special.",
+    ],
+    quote:
+      "We didn't start with a legacy. We started with a dream, worked for it, and built one.",
+    closing: "And this is still just the beginning.",
+    signoff: "DataWiz – Discover. Analyse. Conquer.",
+    inauguration: {
+      date: "March 21st",
+      label: "Club Inauguration",
+      speaker: "Kalyan Reddy Kandula",
+      paragraphs: [
+        "Our journey began with an amazing inauguration on March 21st, featuring Kalyan Reddy Kandula, who shared valuable insights on career roadmaps, industry tools, and personal branding.",
+        "Huge gratitude to our faculty, college, and the incredible audience for making this event unforgettable! This is just the beginning—stay tuned for more!",
+      ],
+      reelUrl:
+        "https://www.instagram.com/reel/DHh9ZTbxfqz/?igsh=MThzNTQxcjFneHdhOA==",
+    },
+  },
   history: {
     title: "Our History",
     summary:
