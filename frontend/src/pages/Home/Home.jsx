@@ -77,7 +77,7 @@ function SocialIcon({ id, className }) {
 }
 
 function BootLoader({ progress, isExiting, onInstantReveal, logoSrc }) {
-  const ringRadius = 122;
+  const ringRadius = 172;
   const ringCircumference = 2 * Math.PI * ringRadius;
   const ringOffset = ringCircumference * (1 - progress / 100);
 
@@ -97,7 +97,7 @@ function BootLoader({ progress, isExiting, onInstantReveal, logoSrc }) {
       <div className="flex flex-col items-center text-center">
         <div className="dw-portal-stage">
           <svg
-            viewBox="0 0 264 264"
+            viewBox="0 0 368 368"
             className="dw-portal-ring h-full w-full"
             aria-hidden="true"
           >
@@ -108,20 +108,20 @@ function BootLoader({ progress, isExiting, onInstantReveal, logoSrc }) {
               </linearGradient>
             </defs>
             <circle
-              cx="132"
-              cy="132"
+              cx="184"
+              cy="184"
               r={ringRadius}
               fill="none"
               stroke="var(--color-line)"
               strokeWidth="1.25"
             />
             <circle
-              cx="132"
-              cy="132"
+              cx="184"
+              cy="184"
               r={ringRadius}
               fill="none"
               stroke="url(#dwRingGrad)"
-              strokeWidth="2"
+              strokeWidth="2.25"
               strokeLinecap="round"
               strokeDasharray={ringCircumference}
               strokeDashoffset={ringOffset}
@@ -133,8 +133,8 @@ function BootLoader({ progress, isExiting, onInstantReveal, logoSrc }) {
               <img
                 src={logoSrc}
                 alt="DATAWIZ 3D logo"
-                width="196"
-                height="196"
+                width="296"
+                height="296"
                 className="h-full w-full object-contain"
               />
             </div>

@@ -49,8 +49,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 264px;
-  height: 264px;
+  width: min(368px, 86vw);
+  height: min(368px, 86vw);
   perspective: 900px;
 }
 
@@ -67,8 +67,8 @@
 
 .dw-portal-emblem {
   position: relative;
-  width: 196px;
-  height: 196px;
+  width: min(296px, 69vw);
+  height: min(296px, 69vw);
   transform-style: preserve-3d;
   animation: dw-portal-snap 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
   transition:

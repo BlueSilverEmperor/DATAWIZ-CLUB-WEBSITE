@@ -61,8 +61,8 @@ function Navbar() {
       const cRect = container.getBoundingClientRect();
       const aRect = activeEl.getBoundingClientRect();
       setIndicator({
-        left: aRect.left - cRect.left + 10,
-        width: Math.max(aRect.width - 20, 0),
+        left: aRect.left - cRect.left + 12,
+        width: Math.max(aRect.width - 24, 0),
         visible: true,
       });
     };
@@ -77,10 +77,10 @@ function Navbar() {
       style={isLightMode ? lightThemeVars : undefined}
       className="sticky top-0 z-50 border-b border-line/70 bg-page/90 text-content backdrop-blur-md transition-colors duration-200"
     >
-      <nav className="mx-auto flex max-w-7xl flex-wrap items-center justify-between px-6 py-4">
+      <nav className="mx-auto flex max-w-7xl flex-wrap items-center justify-between px-6 py-[17px]">
         <NavLink
           to="/"
-          className="inline-flex items-center gap-2.5 text-2xl font-bold tracking-wider transition-transform duration-150 ease-out active:scale-[0.97]"
+          className="inline-flex items-center gap-3 text-[25px] font-bold tracking-wider transition-transform duration-150 ease-out active:scale-[0.97]"
         >
           <img
             src={
@@ -89,9 +89,9 @@ function Navbar() {
                 : "/images/branding/datawiz-logo-3d.png"
             }
             alt="DATAWIZ logo"
-            width="32"
-            height="32"
-            className="h-8 w-8 object-contain"
+            width="38"
+            height="38"
+            className="h-9.5 w-9.5 object-contain"
           />
           <span>
             DATA<span className="text-brand-light">WIZ</span>
@@ -113,7 +113,7 @@ function Navbar() {
           id="navigation-links"
           className={`${
             menuOpen ? "flex" : "hidden"
-          } relative w-full flex-col gap-1 pt-4 md:flex md:w-auto md:flex-row md:items-center md:gap-1 md:pt-0`}
+          } relative w-full flex-col gap-1.5 pt-4 md:flex md:w-auto md:flex-row md:items-center md:gap-2.5 md:pt-0`}
         >
           {links.map((link) => (
             <NavLink
@@ -125,7 +125,7 @@ function Navbar() {
               end={link.path === "/"}
               onClick={() => setMenuOpen(false)}
               className={({ isActive }) =>
-                `rounded-[6px] px-3 py-2 text-sm transition-[color,background-color,transform] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent active:scale-[0.96] ${
+                `rounded-[6px] px-3.5 py-2 text-[15px] transition-[color,background-color,transform] duration-150 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent active:scale-[0.96] ${
                   isActive
                     ? "font-semibold text-brand-light md:bg-surface/60"
                     : "font-medium text-muted hover:bg-surface/70 hover:text-content"
